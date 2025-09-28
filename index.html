@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2><span class="material-icons">dashboard</span> Dashboard</h2>
+      <nav>
+        <ul>
+          <li><span class="material-icons">home</span> Home</li>
+          <li><span class="material-icons">bar_chart</span> Analytics</li>
+          <li><span class="material-icons">folder</span> Projects</li>
+          <li><span class="material-icons">group</span> Teams</li>
+          <li><span class="material-icons">settings</span> Settings</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="search">
+        <span class="material-icons">search</span>
+        <input type="text" placeholder="Search...">
+      </div>
+      <div class="user-info">
+        <span class="material-icons">notifications</span>
+        <span class="material-icons">account_circle</span> Admin
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Projects Section -->
+      <section class="projects">
+        <h3>📁 Projects</h3>
+        <div class="project-grid">
+          <div class="card">
+            <h4>Website Redesign</h4>
+            <p>Modernizing the landing page with responsive design and improved UX.</p>
+          </div>
+          <div class="card">
+            <h4>Analytics Dashboard</h4>
+            <p>Building an interactive dashboard with charts, KPIs, and user data.</p>
+          </div>
+          <div class="card">
+            <h4>Mobile App</h4>
+            <p>Developing a cross-platform app with offline support and push notifications.</p>
+          </div>
+          <div class="card">
+            <h4>Cloud Migration</h4>
+            <p>Migrating legacy servers to AWS with automated CI/CD pipeline setup.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Announcements Section -->
+      <section class="announcements">
+        <h3>📢 Announcements</h3>
+        <ul>
+          <li><span class="material-icons">new_releases</span> New feature rollout tomorrow 🚀</li>
+          <li><span class="material-icons">build</span> Server maintenance on Sunday ⚡</li>
+          <li><span class="material-icons">event</span> Team meeting at 10 AM 🕙</li>
+        </ul>
+      </section>
+
+      <!-- Trending Section -->
+      <section class="trending">
+        <h3>🔥 Trending</h3>
+        <ul>
+          <li><span class="material-icons">star</span> Project Alpha (UI revamp)</li>
+          <li><span class="material-icons">trending_up</span> Analytics Dashboard (user growth)</li>
+          <li><span class="material-icons">brush</span> UI Design Toolkit (open-source)</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
